@@ -1,3 +1,13 @@
+# Improving a data visualisation by telling a data story: The example of the Living Planet Index
+
+This repository contains the code for my written assignment in the course DLBDSEDAV01.
+
+- `notebooks/01_baseline.ipynb`: checks, data preparation and baseline plot (Fig. 1)
+- `notebooks/02_storytelling_graphs.ipynb`: three storytelling graphs (Fig. 2 to Fig. 4)
+- `figures`: all four graphs as PNG files
+
+To run the code, install the packages with `pip install -r requirements.txt`, add the data as described below and run the notebooks in this order.
+
 ## Data
 
 The analysis uses the Living Planet Index by region by the World Wildlife Fund (WWF) and the Zoological Society of London (ZSL), with minor processing by Our World in Data.
