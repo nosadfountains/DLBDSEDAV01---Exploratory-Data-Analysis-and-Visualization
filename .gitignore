@@ -1,3 +1,9 @@
-# LPI data: must not be published (WWF/ZSL data-use agreement, issue I01)
+# Data must not be published (WWF/ZSL data-use agreement)
 data/raw/
 data/processed/
+
+# Mac system files
+.DS_Store
+
+# Virtual environment
+.venv/
